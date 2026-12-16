@@ -6,110 +6,128 @@
 <title>The Glasshouse Atlas — Spot the Difference</title>
 <style>
 :root{
-  --ink:#1d1430; --plum:#2a1b47; --plum2:#3a2563; --teal:#0f766e; --mint:#99f6e4;
-  --coral:#fb7185; --gold:#fbbf24; --paper:#fff7e6; --muted:#c9bde0; --line:#5b4390;
+  --ink:#22312e; --teal:#0d5c55; --teal2:#12836f; --coral:#e5484d; --brass:#b07d2b;
+  --paper:#f6eeda; --card:#fffaf0; --muted:#6b7a72; --line:#d8c9a3;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
 body{
-  font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--paper);
+  font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--ink);
   background:
-    radial-gradient(900px 520px at 12% -10%, #6d28d988 0, transparent 60%),
-    radial-gradient(820px 500px at 92% -4%, #0f766e77 0, transparent 55%),
-    radial-gradient(600px 420px at 55% 115%, #be185d44 0, transparent 60%),
-    repeating-linear-gradient(90deg,#ffffff08 0 2px,transparent 2px 118px),
-    repeating-linear-gradient(0deg,#ffffff06 0 2px,transparent 2px 118px),
-    linear-gradient(160deg,#170f2b,#241243 55%,#0d2f2f);
+    radial-gradient(1100px 560px at 8% -12%, #ffe9b8 0, transparent 55%),
+    radial-gradient(900px 520px at 96% -6%, #bfe8d8 0, transparent 52%),
+    repeating-radial-gradient(circle at 88% 112%, transparent 0 46px, #b07d2b14 46px 48px),
+    repeating-radial-gradient(circle at -6% 108%, transparent 0 54px, #0d5c5512 54px 56px),
+    linear-gradient(165deg,#f8efdb,#f1e3c4 58%,#e7d9b8);
   min-height:100vh;
 }
-header{display:flex;align-items:center;gap:18px;padding:16px 26px 6px;flex-wrap:wrap}
-.logo{font-family:Georgia,"Times New Roman",serif;font-size:36px;font-weight:800;letter-spacing:.5px;text-shadow:0 3px 18px #00000088}
-.logo .accent{color:var(--gold)}
-.tagline{color:var(--muted);font-size:14px}
+header{display:flex;align-items:center;gap:18px;padding:14px 30px 4px;flex-wrap:wrap;max-width:1560px;margin:0 auto}
+.logo{font-family:Palatino,"Palatino Linotype",Georgia,serif;font-size:40px;font-weight:800;letter-spacing:.5px;color:var(--teal)}
+.logo .accent{color:var(--coral)}
+.tagline{color:var(--muted);font-size:14px;font-style:italic}
 .topstats{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
-.pill{background:linear-gradient(180deg,#ffffff22,#ffffff0d);border:1px solid #8b6fc7;border-radius:999px;padding:7px 15px;font-size:14px;box-shadow:inset 0 1px 0 #ffffff44,0 6px 16px #00000055;backdrop-filter:blur(6px)}
-.pill b{color:var(--gold)}
-main{display:grid;grid-template-columns:1fr 300px;gap:18px;padding:14px 26px 26px;max-width:1500px;margin:0 auto}
-@media (max-width:980px){main{grid-template-columns:1fr}}
-.stage{position:relative;background:linear-gradient(165deg,#ffffff1c,#ffffff08 45%,#0f766e22);border:1px solid #8b6fc7;border-radius:22px;padding:18px;backdrop-filter:blur(8px);box-shadow:0 24px 60px #00000077,inset 0 1px 0 #ffffff33}
-.stage::before{content:"";position:absolute;inset:8px;border:1.5px dashed #fbbf2455;border-radius:16px;pointer-events:none}
-.scenehead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:10px}
-.scenehead h1{font-size:24px;margin:0}
-.chapter{color:var(--mint);font-size:13px;text-transform:uppercase;letter-spacing:2px}
-.remain{margin-left:auto;font-size:16px}
-.remain b{color:var(--gold);font-size:20px}
-.panels{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:700px){.panels{grid-template-columns:1fr}}
-.panel{position:relative;border-radius:16px;overflow:hidden;border:5px solid #3a2563;outline:2px solid #fbbf2466;box-shadow:0 18px 42px #00000088,inset 0 0 0 2px #ffffff22;background:#000}
-.panel::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,#ffffff26 0%,transparent 28%,transparent 72%,#ffffff14 100%);mix-blend-mode:screen}
+.pill{background:var(--card);border:1.5px solid var(--brass);border-radius:999px;padding:7px 16px;font-size:14px;box-shadow:0 3px 0 #b07d2b55}
+.pill b{color:var(--coral)}
+main{max-width:1560px;margin:0 auto;padding:10px 30px 8px}
+.stage{position:relative}
+.scenehead{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:4px 2px 12px}
+.scenehead h1{font-family:Palatino,Georgia,serif;font-size:34px;margin:0;color:var(--ink)}
+.chapter{color:var(--teal2);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:3px}
+.remain{margin-left:auto;font-size:17px;background:var(--teal);color:#fff;border-radius:999px;padding:8px 18px;box-shadow:0 4px 0 #083f3a}
+.remain b{color:#ffd166;font-size:21px}
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:760px){.panels{grid-template-columns:1fr}}
+.panel{position:relative;border-radius:10px;overflow:hidden;border:10px solid var(--teal);outline:3px solid var(--brass);outline-offset:-16px;
+  box-shadow:0 26px 50px #5b4a1f45,0 6px 0 #083f3a;background:#000;transition:transform .25s ease}
+.panel:hover{transform:translateY(-3px)}
 .panel svg{display:block;width:100%;height:auto;cursor:crosshair}
-.panel .cap{position:absolute;left:10px;top:8px;z-index:3;background:linear-gradient(180deg,#fbbf24,#d97706);color:#451a03;font-weight:800;
-  font-size:12px;letter-spacing:2px;padding:4px 12px;border-radius:999px;pointer-events:none;box-shadow:0 4px 12px #00000066}
-.marker{position:absolute;width:54px;height:54px;margin:-27px 0 0 -27px;border:4px solid var(--coral);
-  border-radius:50%;pointer-events:none;animation:pop .35s ease-out;box-shadow:0 0 0 3px #ffffff88,0 0 18px var(--coral)}
-.marker::after{content:"✓";position:absolute;right:-12px;top:-14px;background:var(--coral);color:#fff;
-  width:22px;height:22px;border-radius:50%;font-size:14px;line-height:22px;text-align:center;font-weight:800}
-@keyframes pop{0%{transform:scale(.3);opacity:0}60%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
-.hintring{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border:4px dashed var(--gold);
+.panel .cap{position:absolute;left:14px;top:12px;z-index:3;background:linear-gradient(180deg,#ffd166,#e8a93d);color:#4a2f05;font-weight:900;
+  font-size:13px;letter-spacing:3px;padding:5px 14px;border-radius:4px;pointer-events:none;box-shadow:0 3px 0 #92600f}
+.marker{position:absolute;width:58px;height:58px;margin:-29px 0 0 -29px;border:5px solid var(--coral);
+  border-radius:50%;pointer-events:none;animation:stamp .4s cubic-bezier(.2,1.6,.4,1);box-shadow:0 0 0 3px #ffffffcc,0 0 22px #e5484daa}
+.marker::before{content:"";position:absolute;inset:-5px;border:3px solid var(--coral);border-radius:50%;animation:ripple .8s ease-out forwards}
+.marker::after{content:"✓";position:absolute;right:-13px;top:-15px;background:var(--coral);color:#fff;
+  width:24px;height:24px;border-radius:50%;font-size:15px;line-height:24px;text-align:center;font-weight:900;box-shadow:0 2px 6px #0006}
+@keyframes stamp{0%{transform:scale(1.9) rotate(-14deg);opacity:0}60%{transform:scale(.92)}100%{transform:scale(1);opacity:1}}
+@keyframes ripple{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.1);opacity:0}}
+.hintring{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border:4px dashed #e8a93d;
   border-radius:50%;pointer-events:none;animation:pulse 1s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(.85);opacity:.6}50%{transform:scale(1.1);opacity:1}}
-.missx{position:absolute;transform:translate(-50%,-50%);color:#fda4af;font-size:34px;font-weight:900;
-  pointer-events:none;text-shadow:0 2px 8px #000;animation:fadeup .8s ease-out forwards}
-.floatpts{position:absolute;z-index:6;transform:translate(-50%,-50%);color:var(--gold);font-weight:900;font-size:26px;
-  pointer-events:none;text-shadow:0 2px 0 #92400e,0 4px 14px #000;animation:fadeup 1.1s ease-out forwards}
-.spark{position:absolute;z-index:6;width:9px;height:9px;margin:-4px;border-radius:50%;pointer-events:none;
-  background:radial-gradient(circle,#fff7e6,#fbbf24 55%,transparent 72%);animation:spark .75s ease-out forwards}
-@keyframes spark{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
-@keyframes fadeup{0%{opacity:1;margin-top:0}100%{opacity:0;margin-top:-46px}}
+@keyframes pulse{0%,100%{transform:scale(.85);opacity:.6}50%{transform:scale(1.12);opacity:1}}
+.missx{position:absolute;transform:translate(-50%,-50%);color:var(--coral);font-size:36px;font-weight:900;
+  pointer-events:none;text-shadow:0 2px 0 #fff;animation:fadeup .8s ease-out forwards}
+.floatpts{position:absolute;z-index:6;transform:translate(-50%,-50%);color:#b45309;font-weight:900;font-size:30px;
+  pointer-events:none;text-shadow:0 2px 0 #fff7e6,0 4px 14px #0003;animation:fadeup 1.1s ease-out forwards}
+.spark{position:absolute;z-index:6;width:10px;height:10px;margin:-5px;border-radius:2px;pointer-events:none;
+  animation:spark .8s ease-out forwards}
+@keyframes spark{0%{transform:translate(0,0) rotate(0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(220deg) scale(.2);opacity:0}}
+@keyframes fadeup{0%{opacity:1;margin-top:0}100%{opacity:0;margin-top:-50px}}
 .shake{animation:shake .35s}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.veil{position:absolute;inset:0;background:#170f2bd9;backdrop-filter:blur(6px);display:none;
-  align-items:center;justify-content:center;font-size:26px;font-weight:700;z-index:5;text-align:center;padding:20px}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.veil{position:absolute;inset:0;background:#f6eedae8;backdrop-filter:blur(6px);display:none;color:var(--teal);
+  align-items:center;justify-content:center;font-size:28px;font-weight:800;z-index:5;text-align:center;padding:20px}
 .veil.on{display:flex}
-aside{display:flex;flex-direction:column;gap:14px}
-.card{position:relative;background:linear-gradient(165deg,#ffffff1e,#ffffff09 50%,#0f766e1f);border:1px solid #8b6fc7;border-radius:18px;padding:16px;box-shadow:0 16px 38px #00000066,inset 0 1px 0 #ffffff30;backdrop-filter:blur(8px)}
-.card::before{content:"";position:absolute;inset:6px;border:1.5px dashed #99f6e444;border-radius:13px;pointer-events:none}
-.card h2{margin:0 0 10px;font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--mint)}
-.timer{font-family:Georgia,serif;font-size:52px;font-weight:800;line-height:1;text-shadow:0 4px 18px #00000088}
+.msg{text-align:center;min-height:28px;font-size:18px;font-weight:800;color:var(--teal);margin:14px 0 4px}
+.ticket{display:grid;grid-template-columns:1.15fr 1fr 1.5fr;gap:0;margin-top:10px;background:var(--card);
+  border:2px solid var(--brass);border-radius:14px;box-shadow:0 14px 34px #5b4a1f33;overflow:hidden}
+@media (max-width:980px){.ticket{grid-template-columns:1fr}}
+.cell{padding:16px 22px;position:relative}
+.cell+.cell{border-left:2px dashed var(--line)}
+@media (max-width:980px){.cell+.cell{border-left:none;border-top:2px dashed var(--line)}}
+.cell h2{margin:0 0 8px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--brass)}
+.timer{font-family:Palatino,Georgia,serif;font-size:58px;font-weight:800;line-height:1;color:var(--ink)}
 .timer.low{color:var(--coral);animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.45}}
-.tbar{height:10px;background:#00000066;border-radius:99px;overflow:hidden;margin-top:8px}
-.tbar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--mint));border-radius:99px;transition:width .3s linear}
-.tbar i.low{background:linear-gradient(90deg,#be123c,var(--coral))}
-.dots{display:flex;gap:7px;flex-wrap:wrap;margin-top:4px}
-.dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);background:transparent}
-.dot.found{background:var(--coral);border-color:var(--coral);box-shadow:0 0 10px var(--coral)}
-.row{display:flex;justify-content:space-between;font-size:15px;padding:3px 0}
-.row b{color:var(--gold)}
-.combo{font-size:22px;font-weight:800;color:var(--gold);min-height:28px}
-.cbar{height:7px;background:#00000066;border-radius:99px;overflow:hidden}
-.cbar i{display:block;height:100%;background:var(--gold);width:0}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-button{font:inherit;font-weight:700;border-radius:13px;padding:11px 10px;cursor:pointer;
-  background:linear-gradient(180deg,#4a3190,#33205e);color:var(--paper);border:1px solid #8b6fc7;box-shadow:inset 0 1px 0 #ffffff33,0 6px 14px #00000055;transition:transform .08s,background .15s}
-button:hover{background:#4a3190}
-button:active{transform:scale(.96)}
-button.primary{background:linear-gradient(135deg,var(--coral),#e11d48);border-color:#fda4af}
-button:disabled{opacity:.45;cursor:not-allowed}
-.map{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.map button{padding:9px 2px;font-size:13px;line-height:1.35}
-.map button.cur{outline:3px solid var(--gold)}
+.tbar{height:12px;background:#e9dcbc;border-radius:99px;overflow:hidden;margin-top:9px}
+.tbar i{display:block;height:100%;border-radius:99px;transition:width .3s linear;
+  background:repeating-linear-gradient(45deg,var(--teal2) 0 12px,var(--teal) 12px 24px)}
+.tbar i.low{background:repeating-linear-gradient(45deg,var(--coral) 0 12px,#b91c1c 12px 24px)}
+.dots{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.dot{width:22px;height:22px;border-radius:50%;border:2.5px solid var(--muted);background:#fff}
+.dot.found{background:var(--coral);border-color:var(--coral);box-shadow:0 0 10px #e5484d88}
+.row{display:flex;justify-content:space-between;font-size:16px;padding:3px 0}
+.row b{color:var(--teal)}
+.combo{font-size:23px;font-weight:900;color:#b45309;min-height:30px}
+.cbar{height:8px;background:#e9dcbc;border-radius:99px;overflow:hidden}
+.cbar i{display:block;height:100%;background:linear-gradient(90deg,#e8a93d,var(--coral));width:0}
+.btns{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+@media (max-width:560px){.btns{grid-template-columns:1fr 1fr}}
+button{font:inherit;font-weight:800;border-radius:10px;padding:11px 8px;cursor:pointer;
+  background:#fff;color:var(--teal);border:2px solid var(--teal);box-shadow:0 3px 0 var(--teal);transition:transform .08s,background .15s}
+button:hover{background:#e6f4ef}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--teal)}
+button.primary{background:var(--coral);color:#fff;border-color:#b91c1c;box-shadow:0 3px 0 #b91c1c}
+button:disabled{opacity:.4;cursor:not-allowed}
+.keys{font-size:12.5px;color:var(--muted);line-height:1.7;margin:10px 0 0}
+.below{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:18px}
+@media (max-width:980px){.below{grid-template-columns:1fr}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 20px;box-shadow:0 10px 26px #5b4a1f26}
+.card h2{margin:0 0 12px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--brass)}
+.map{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}
+@media (max-width:560px){.map{grid-template-columns:repeat(4,1fr)}}
+.map button{padding:10px 2px;font-size:15px;line-height:1.4}
+.map button.cur{background:var(--teal);color:#fff;outline:3px solid #ffd166}
 .map button.locked{opacity:.4}
-.stars{color:var(--gold);font-size:12px;letter-spacing:1px}
-.ach{display:grid;grid-template-columns:1fr 1fr;gap:7px;font-size:12.5px}
-.ach div{background:#00000033;border-radius:10px;padding:7px 9px;color:var(--muted)}
-.ach div.on{color:var(--paper);background:#0f766e55;outline:1px solid var(--teal)}
-.msg{min-height:24px;font-size:16px;font-weight:700;color:var(--mint);text-shadow:0 2px 10px #000}
-.keys{font-size:12.5px;color:var(--muted);line-height:1.7}
-.overlay{position:fixed;inset:0;background:#120a24d9;display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
+.stars{color:#e8a93d;font-size:12px;letter-spacing:1px}
+.ach{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13.5px}
+.ach div{background:#f1e6cb;border-radius:9px;padding:8px 11px;color:var(--muted)}
+.ach div.on{color:var(--ink);background:#d7f0e2;outline:1.5px solid var(--teal2);font-weight:700}
+.overlay{position:fixed;inset:0;background:#22312ecc;display:none;align-items:center;justify-content:center;z-index:20;padding:20px}
 .overlay.on{display:flex}
-.sheet{background:linear-gradient(165deg,#33205e,#1d3a3a);border:1px solid var(--line);border-radius:24px;
-  padding:34px 40px;text-align:center;max-width:520px;width:100%;box-shadow:0 30px 80px #000a}
-.sheet h2{margin:0 0 6px;font-size:32px}
-.bigstars{font-size:52px;color:var(--gold);letter-spacing:8px;text-shadow:0 4px 20px #fbbf2466}
-.sheet .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:18px 0;text-align:left;font-size:16px}
+.sheet{background:var(--card);border:3px solid var(--brass);border-radius:18px;
+  padding:34px 42px;text-align:center;max-width:540px;width:100%;box-shadow:0 30px 80px #0009}
+.sheet h2{font-family:Palatino,Georgia,serif;margin:0 0 6px;font-size:36px;color:var(--teal)}
+.bigstars{font-size:56px;color:#e8a93d;letter-spacing:10px;text-shadow:0 4px 0 #b07d2b55}
+.sheet .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin:18px 0;text-align:left;font-size:16px}
 .sheet .btns{grid-template-columns:1fr 1fr 1fr}
-footer{padding:0 26px 22px;color:var(--muted);font-size:13px;max-width:1500px;margin:0 auto}
+footer{padding:16px 30px 24px;color:var(--muted);font-size:13px;max-width:1560px;margin:0 auto;text-align:center;font-style:italic}
+/* in-scene motion: identical on both plates */
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.drift2{animation:drift 19s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
+.rays{transform-origin:512px 74px;animation:spin 46s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sway{transform-origin:300px 450px;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-.35deg)}to{transform:rotate(.35deg)}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
 }
@@ -140,14 +158,14 @@ footer{padding:0 26px 22px;color:var(--muted);font-size:13px;max-width:1500px;ma
     </div>
     <p class="msg" id="msg">Click a difference on either plate.</p>
   </section>
-  <aside>
-    <div class="card">
+  <section class="ticket">
+    <div class="cell">
       <h2>Time</h2>
       <div class="timer" id="timer">2:30</div>
       <div class="tbar"><i id="tbarFill"></i></div>
-      <div class="dots" id="dots" style="margin-top:12px"></div>
+      <div class="dots" id="dots"></div>
     </div>
-    <div class="card">
+    <div class="cell">
       <h2>Score</h2>
       <div class="row"><span>Score</span><b id="score">0</b></div>
       <div class="row"><span>Found</span><b id="foundCount">0/0</b></div>
@@ -156,7 +174,7 @@ footer{padding:0 26px 22px;color:var(--muted);font-size:13px;max-width:1500px;ma
       <div class="combo" id="combo"></div>
       <div class="cbar"><i id="comboFill"></i></div>
     </div>
-    <div class="card">
+    <div class="cell">
       <h2>Tools</h2>
       <div class="btns">
         <button id="hintBtn">💡 Hint (−50)</button>
@@ -168,6 +186,8 @@ footer{padding:0 26px 22px;color:var(--muted);font-size:13px;max-width:1500px;ma
       </div>
       <p class="keys">Keys: 1–= jump to unlocked plate · H hint · P pause · Z zoom · M mute · R restart. A miss costs time and breaks your combo; warm/cold tells you how close you were.</p>
     </div>
+  </section>
+  <section class="below">
     <div class="card">
       <h2>Atlas plates</h2>
       <div class="map" id="map"></div>
@@ -176,7 +196,7 @@ footer{padding:0 26px 22px;color:var(--muted);font-size:13px;max-width:1500px;ma
       <h2>Achievements</h2>
       <div class="ach" id="ach"></div>
     </div>
-  </aside>
+  </section>
 </main>
 <footer>Original hand-coded SVG plates. Progress, stars, achievements and the daily streak are saved on this device only.</footer>
 
@@ -317,16 +337,22 @@ function sceneSVG(idx,side){
   s+='<rect width="600" height="450" fill="url(#'+gid+')"/>';
   for(let i=0;i<26;i++){const x=Math.round(r()*590)+5,y=Math.round(r()*170)+8;
     s+='<circle cx="'+x+'" cy="'+y+'" r="'+(1.6+r()*2.4).toFixed(1)+'" fill="#ffffff" opacity="'+(0.35+r()*0.5).toFixed(2)+'"/>';}
-  s+='<circle cx="512" cy="74" r="30" fill="#fff7e6" opacity=".9"/><circle cx="512" cy="74" r="44" fill="#fff7e6" opacity=".18"/>';
+  s+='<g class="rays" opacity=".16" fill="#fff3c4">'+[0,30,60,90,120,150].map(a=>'<path d="M512 74 L'+(512+120*Math.cos(a*Math.PI/180))+' '+(74+120*Math.sin(a*Math.PI/180))+' L'+(512+120*Math.cos((a+13)*Math.PI/180))+' '+(74+120*Math.sin((a+13)*Math.PI/180))+'z"/>').join("")+'</g>';
+  s+='<circle cx="512" cy="74" r="30" fill="#fff7e6" opacity=".95"/><circle cx="512" cy="74" r="46" fill="#fff7e6" opacity=".22"/>';
   /* far layer: cloud banks + distant tree line + light rays */
   for(let i=0;i<5;i++){const cx=70+i*125+(idx%3)*18,cy=52+(i%2)*34;
-    s+='<g fill="#ffffff" opacity=".20"><ellipse cx="'+cx+'" cy="'+cy+'" rx="52" ry="15"/><ellipse cx="'+(cx+30)+'" cy="'+(cy-9)+'" rx="34" ry="13"/></g>';}
+    s+='<g class="'+(i%2?"drift2":"drift")+'" fill="#ffffff" opacity=".42"><ellipse cx="'+cx+'" cy="'+cy+'" rx="56" ry="16"/><ellipse cx="'+(cx+32)+'" cy="'+(cy-10)+'" rx="36" ry="14"/><ellipse cx="'+(cx-34)+'" cy="'+(cy-6)+'" rx="30" ry="11"/></g>';}
   s+='<path d="M90 0 L210 450 L300 450 L190 0z M360 0 L470 450 L540 450 L440 0z" fill="#ffffff" opacity=".05"/>';
   let far='M0 318 ';
   for(let x=0;x<=600;x+=40){far+='L'+x+' '+(292+Math.round(r()*26))+' ';}
   s+='<path d="'+far+'L600 450 L0 450z" fill="#000000" opacity=".16"/>';
   for(let i=0;i<14;i++){const x=18+i*44+Math.round(r()*16),h=34+Math.round(r()*30);
     s+='<path d="M'+x+' 330 l13 -'+h+' l13 '+h+'z" fill="#000000" opacity=".20"/>';}
+  s+='<g opacity=".55"><path d="M-20 320 L90 190 L175 320z" fill="#7d8fa8"/><path d="M90 190 L118 232 L100 224 L86 238 L66 226z" fill="#ffffff"/>'
+    +'<path d="M120 320 L250 165 L365 320z" fill="#6b7f9c"/><path d="M250 165 L286 212 L262 202 L246 218 L222 204z" fill="#ffffff"/>'
+    +'<path d="M400 320 L505 200 L620 320z" fill="#7d8fa8"/><path d="M505 200 L532 240 L514 232 L500 246 L482 234z" fill="#ffffff"/></g>';
+  s+='<g class="drift" stroke="#22312e" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55">'
+    +[[70,66],[112,50],[152,72],[196,54]].map(b=>'<path d="M'+(b[0]-11)+' '+b[1]+' q11-9 22 0 q11-9 22 0"/>').join("")+'</g>';
   s+='<path d="M0 300 Q140 215 300 285 T600 270 V450 H0z" fill="'+sc.hill+'"/>';
   s+='<path d="M0 365 Q200 325 600 360 V450 H0z" fill="'+sc.ground+'"/>';
   s+='<path d="M248 450 Q300 380 352 450z" fill="#00000026"/>';
@@ -367,8 +393,12 @@ function sceneSVG(idx,side){
     +'<path d="M14 450 V150 Q14 14 300 14 Q586 14 586 150 V450"/>'
     +'<path d="M86 450 V170 Q86 60 300 60 Q514 60 514 170 V450"/>'
     +'<path d="M14 150 H586 M14 300 H86 M514 300 H586"/></g>';
-  for(const fx of [26,574]){for(let i=0;i<6;i++){const fy=446-i*17,dir=fx<300?1:-1;
-    s+='<path d="M'+fx+' '+fy+' q'+(dir*34)+' -8 '+(dir*46)+' -30 q'+(-dir*30)+' 2 '+(-dir*46)+' 30z" fill="#0b3d2e" opacity=".55"/>';}}
+  let grass='<g class="sway">';
+  for(let i=0;i<42;i++){const gx=6+i*14.5+((i*37)%9),gh=26+((i*53)%30);
+    grass+='<path d="M'+gx+' 450 q'+((i%3)-1)*7+' -'+gh+' '+(((i%3)-1)*12)+' -'+(gh+14)+'" stroke="#0b3d2e" stroke-width="4" fill="none" stroke-linecap="round" opacity=".34"/>';}
+  s+=grass+'</g>';
+  for(const fx of [18,582]){for(let i=0;i<7;i++){const fy=448-i*20,dir=fx<300?1:-1;
+    s+='<path d="M'+fx+' '+fy+' q'+(dir*44)+' -10 '+(dir*60)+' -38 q'+(-dir*38)+' 3 '+(-dir*60)+' 38z" fill="#0b3d2e" opacity=".62"/>';}}
   s+='<rect width="600" height="450" fill="none" stroke="#000000" stroke-width="26" opacity=".16"/>';
   s+='</svg>';
   return s;
@@ -413,9 +443,10 @@ function markerAt(x,y){
 }
 function burst(panel,x,y){
   const rect=panel.getBoundingClientRect();
-  for(let i=0;i<16;i++){
+  for(let i=0;i<22;i++){
     const sp=document.createElement("span");sp.className="spark";
-    const a=(i/16)*Math.PI*2,dist=42+Math.random()*46;
+    const a=(i/22)*Math.PI*2,dist=48+Math.random()*62;
+    sp.style.background=PALETTE[i%PALETTE.length];
     sp.style.left=(x/600*rect.width)+"px";sp.style.top=(y/450*rect.height)+"px";
     sp.style.setProperty("--dx",Math.round(Math.cos(a)*dist)+"px");
     sp.style.setProperty("--dy",Math.round(Math.sin(a)*dist-18)+"px");
